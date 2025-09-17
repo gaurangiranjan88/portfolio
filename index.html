@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Content Writer | Business & Economics</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">ContentPro</div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#writeups">Latest</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Expert Content Writer</h1>
+                    <p>Specializing in Business Management, Economics, and Finance. Creating compelling case studies, insightful articles, and engaging blogs that drive results. 
+                        Start off by reading some of my write ups below and connect!
+                    </p>
+                    <a href="#contact" class="cta-button">Get In Touch</a>
+                </div>
+                <div class="hero-image">
+                    <img src="icon2.jpeg" alt="Professional Content Writer" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Writeups Section -->
+    <section id="writeups" class="writeups">
+        <div class="section">
+            <h2 class="section-title">Latest Writeups</h2>
+            <div class="writeups-grid">
+                <div class="writeup-card fade-in">
+                    <div class="writeup-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="writeup-content">
+                        <h3>Market Analysis: Q4 2024 Trends</h3>
+                        <p>Comprehensive analysis of market trends, consumer behavior patterns, and economic indicators that shaped the final quarter of 2024.</p>
+                        <a href="#" class="read-button" onclick="openExternalLink('market-analysis')">Read Article</a>
+                    </div>
+                </div>
+                <div class="writeup-card fade-in">
+                    <div class="writeup-image">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="writeup-content">
+                        <h3>Corporate Strategy Revolution</h3>
+                        <p>Exploring how modern businesses are adapting their strategies to navigate digital transformation and changing market dynamics.</p>
+                        <a href="#" class="read-button" onclick="openExternalLink('corporate-strategy')">Read Article</a>
+                    </div>
+                </div>
+                <div class="writeup-card fade-in">
+                    <div class="writeup-image">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="writeup-content">
+                        <h3>Financial Planning Essentials</h3>
+                        <p>A deep dive into effective financial planning strategies for both individuals and businesses in an uncertain economic climate.</p>
+                        <a href="#" class="read-button" onclick="openExternalLink('financial-planning')">Read Article</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section">
+            <h2 class="section-title">My Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Research</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Content Optimization</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Creative Writing</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Public Speaking</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3>Article Writing</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Critical Thinking</h3>
+                </div>
+                <div class="skill-item fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Canva Design</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="section">
+            <h2 class="section-title">Content Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card fade-in" onclick="openCategoryPage('case-studies')">
+                    <div class="category-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Case Studies</h3>
+                    <p>In-depth analysis of real business scenarios, challenges, and strategic solutions.</p>
+                </div>
+                <div class="category-card fade-in" onclick="openCategoryPage('technology')">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Technology</h3>
+                    <p>Exploring the latest tech trends, digital transformation, and innovation impacts.</p>
+                </div>
+                <div class="category-card fade-in" onclick="openCategoryPage('self-care')">
+                    <div class="category-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Self Care</h3>
+                    <p>Wellness strategies, work-life balance, and personal development insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Connect With Me</h2>
+                    <p>Ready to collaborate? Let's discuss your content needs and create something amazing together.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>gaurangir240@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 88179 07699</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Available Worldwide</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-form">
+                    <h3>Share Your Review & Get In Touch</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message / Review</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Pages (Hidden by default) -->
+    <div id="case-studies-page" class="category-page" style="display: none;">
+        <div class="page-header">
+            <h1>Case Studies</h1>
+            <p>Real business scenarios and strategic solutions</p>
+        </div>
+        <div class="section">
+            <button class="back-button" onclick="goBack()">← Back to Main</button>
+            <div class="articles-grid">
+                <div class="article-card">
+                    <h3>Digital Transformation at Fortune 500</h3>
+                    <div class="article-meta">
+                        <span>March 2025</span>
+                        <span>15 min read</span>
+                    </div>
+                    <p>A comprehensive case study analyzing how a Fortune 500 company successfully navigated digital transformation, overcoming challenges and achieving measurable results.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('digital-transformation-case')">Read Full Study</a>
+                </div>
+                <div class="article-card">
+                    <h3>Startup Growth Strategy Analysis</h3>
+                    <div class="article-meta">
+                        <span>February 2025</span>
+                        <span>12 min read</span>
+                    </div>
+                    <p>Examining the growth strategies of successful startups and the key factors that contributed to their rapid scaling and market penetration.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('startup-growth-case')">Read Full Study</a>
+                </div>
+                <div class="article-card">
+                    <h3>Crisis Management Success Story</h3>
+                    <div class="article-meta">
+                        <span>January 2025</span>
+                        <span>18 min read</span>
+                    </div>
+                    <p>How a mid-sized company successfully navigated through a major crisis, implementing effective communication strategies and maintaining stakeholder confidence.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('crisis-management-case')">Read Full Study</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="technology-page" class="category-page" style="display: none;">
+        <div class="page-header">
+            <h1>Technology</h1>
+            <p>Latest tech trends and digital innovations</p>
+        </div>
+        <div class="section">
+            <button class="back-button" onclick="goBack()">← Back to Main</button>
+            <div class="articles-grid">
+                <div class="article-card">
+                    <h3>AI Revolution in Business Operations</h3>
+                    <div class="article-meta">
+                        <span>March 2025</span>
+                        <span>10 min read</span>
+                    </div>
+                    <p>Exploring how artificial intelligence is transforming business operations, from automation to predictive analytics and customer experience enhancement.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('ai-business-revolution')">Read Full Article</a>
+                </div>
+                <div class="article-card">
+                    <h3>Blockchain Beyond Cryptocurrency</h3>
+                    <div class="article-meta">
+                        <span>February 2025</span>
+                        <span>14 min read</span>
+                    </div>
+                    <p>Understanding the practical applications of blockchain technology in supply chain management, healthcare, and financial services beyond digital currencies.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('blockchain-applications')">Read Full Article</a>
+                </div>
+                <div class="article-card">
+                    <h3>The Future of Remote Work Technology</h3>
+                    <div class="article-meta">
+                        <span>January 2025</span>
+                        <span>8 min read</span>
+                    </div>
+                    <p>Analyzing emerging technologies that are shaping the future of remote work, including virtual reality, collaborative platforms, and productivity tools.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('remote-work-tech')">Read Full Article</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="self-care-page" class="category-page" style="display: none;">
+        <div class="page-header">
+            <h1>Self Care</h1>
+            <p>Wellness, balance, and personal development</p>
+        </div>
+        <div class="section">
+            <button class="back-button" onclick="goBack()">← Back to Main</button>
+            <div class="articles-grid">
+                <div class="article-card">
+                    <h3>Work-Life Balance in the Digital Age</h3>
+                    <div class="article-meta">
+                        <span>March 2025</span>
+                        <span>7 min read</span>
+                    </div>
+                    <p>Strategies for maintaining healthy boundaries between work and personal life in an increasingly connected world, with practical tips for professionals.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('work-life-balance')">Read Full Article</a>
+                </div>
+                <div class="article-card">
+                    <h3>Mindfulness for Business Professionals</h3>
+                    <div class="article-meta">
+                        <span>February 2025</span>
+                        <span>9 min read</span>
+                    </div>
+                    <p>How mindfulness practices can enhance productivity, reduce stress, and improve decision-making skills in high-pressure business environments.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('mindfulness-business')">Read Full Article</a>
+                </div>
+                <div class="article-card">
+                    <h3>Building Resilience in Your Career</h3>
+                    <div class="article-meta">
+                        <span>January 2025</span>
+                        <span>11 min read</span>
+                    </div>
+                    <p>Developing emotional resilience and adaptability to navigate career challenges, setbacks, and transitions with confidence and growth mindset.</p>
+                    <a href="#" class="read-button" onclick="openExternalLink('career-resilience')">Read Full Article</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
